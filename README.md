@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey folks, I'm ZacharyGlacier 🎮
 
-<!--
-**ZacharyGlacier/ZacharyGlacier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer · learning Swedish & Slovak
 
-Here are some ideas to get you started:
+> Hi there! Writing more C · Python & Django 🛠️ 🌌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly Linux and Python.
+
+**What do you do outside of code?**
+Into cycling. Trying to keep the plants alive.
+
+**What do you do?**
+I'm a ML engineer. Always tinkering. Based in Sofia Bulgaria.
+
+**Which languages do you speak?**
+Speaks Vietnamese & Polish.
+
+**What do you work with?**
+`C & Linux` · `Java` · `Go & Docker` · `Python & Flask` · `Scala` · `Python & FastAPI` · `JavaScript & React`.
